@@ -1,0 +1,45 @@
+#GREEN{
+    width: 133px;
+    height: 40px;
+    color: white;
+    background-color: #4CAF4F;
+}
+.arrow{
+    color: white;
+}
+.left{
+    font-size: 44.55px;
+}
+.color{
+    color:  #4D4D4D;
+}
+.headercolor{
+    color: #F5F7FA;
+}
+.left div{
+    color: #4CAF4F;
+}
+.page{
+    font-size: 1rem;
+}
+.buss{
+    color: #4CAF4F;
+}
+
+.container{
+    display: flex;
+}
+#green{
+   width: 145px;
+    height: 50px;
+    font-size: 1rem;
+    color: white;
+    background-color: #4CAF4F;
+}
+
+
+@media only screen and (max-width: 992px){
+    .navbar-nav li{
+        text-align: center;
+    }
+}
