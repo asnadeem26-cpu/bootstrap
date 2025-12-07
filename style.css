@@ -13,10 +13,46 @@
 .color{
     color:  #4D4D4D;
 }
+.link{
+    color: white;
+}
+.ul li{
+    text-decoration: none;
+    color: white;
+}
+li{
+    text-decoration: none;
+    color: white;
+}
 .headercolor{
     color: #F5F7FA;
 }
 .left div{
+    color: #4CAF4F;
+}
+.icons{
+    color: white;
+}
+.back{
+    background-color: #F5F7FA;
+}
+.containerpannel{
+    background-color:#263238 ;
+    color:#ffff;
+}
+.logo{
+    color: white;
+}
+.BUTT{
+    text-align: center;
+}
+.one{
+    display: flex;
+}
+.mem{
+    font-size: 1rem;
+}
+.div{
     color: #4CAF4F;
 }
 .page{
@@ -24,6 +60,9 @@
 }
 .buss{
     color: #4CAF4F;
+}
+.navbar-nav {
+    margin-inline-start: auto;
 }
 
 .container{
